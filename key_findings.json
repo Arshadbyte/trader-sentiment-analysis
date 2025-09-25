@@ -1,0 +1,10 @@
+{
+  "best_sentiment": "Fear",
+  "best_profit": 6699925.19,
+  "win_rate_fear": 41.51,
+  "win_rate_greed": 44.65,
+  "win_rate_extreme_greed": 49.01,
+  "win_rate_neutral": 31.72,
+  "total_trades": 184263,
+  "statistical_significance": true
+}

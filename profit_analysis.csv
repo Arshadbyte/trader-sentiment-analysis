@@ -1,0 +1,5 @@
+classification,total_profit,average_profit,trade_count,win_rate,median_profit
+Extreme Greed,176965.49,25.42,6962,49.01,0.0
+Fear,6699925.19,50.05,133871,41.51,0.0
+Greed,3189616.54,87.89,36289,44.65,0.0
+Neutral,158742.38,22.23,7141,31.72,0.0

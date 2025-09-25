@@ -1,0 +1,5 @@
+classification,Closed PnL_count,Closed PnL_mean,Closed PnL_std,Closed PnL_min,Closed PnL_max,Closed PnL_sum,Size USD_mean,Size USD_median,Account_nunique
+Extreme Greed,6962,25.42,306.17,-21524.4,2500.96,176965.49,5660.27,1148.64,5
+Fear,133871,50.05,909.12,-35681.75,135329.09,6699925.19,5259.98,605.07,32
+Greed,36289,87.89,1148.34,-117990.1,44223.45,3189616.54,3182.88,499.94,29
+Neutral,7141,22.23,633.7,-18360.67,18282.19,158742.38,3058.85,554.16,8
